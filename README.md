@@ -178,13 +178,13 @@ These patterns were observed in PDFs damaged by Grimmory metadata updates prior 
 
 ## Screenshots
 
-### Progress Display
+### Running the Tool
 
-![Progress Screenshot](screenshots/start.png)
+<img src="./assets/images/start.png" alt="Screenshot 1" width="100%">
 
-### CSV Results
+### Results
 
-![CSV Screenshot](screenshots/results.png)
+<img src="./assets/images/results.png" alt="Screenshot 2" width="100%">
 
 ---
 
